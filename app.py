@@ -14,6 +14,8 @@ from geopy.geocoders import Nominatim
 from geopy.distance import geodesic
 import math
 
+import utils.transport
+import utils.session
 load_dotenv()
 os.environ["CUDA_VISIBLE_DEVICES"] = "-1"
 
